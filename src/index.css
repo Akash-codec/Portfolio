@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "Space Mono", monospace;
+  --font-handwriting: "Caveat", cursive;
+
+  --color-primary: #ffd93d;
+  --color-secondary: #66d9ef;
+  --color-tertiary: #a8e6cf;
+  --color-accent: #f92672;
+  --color-dark: #242424;
+  --color-light: #ffffff;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    @apply font-sans antialiased text-slate-800 bg-slate-50 dark:bg-slate-900 dark:text-slate-100;
+  }
+}
